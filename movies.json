@@ -1,0 +1,503 @@
+{
+  "mcu": [
+    {
+      "title": "Iron Man",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2008-05-02",
+      "poster": "iron_man.jpeg"
+    },
+    {
+      "title": "The Incredible Hulk",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2008-06-13",
+      "poster": "The_Incredible_Hulk.jpeg"
+    },
+    {
+      "title": "Iron Man 2",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2010-05-07",
+      "poster": "Iron_Man_2.jpeg"
+    },
+    {
+      "title": "Thor",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2011-05-06",
+      "poster": "Thor.jpeg"
+    },
+    {
+      "title": "Captain America: The First Avenger",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2011-07-22",
+      "poster": "captain_america_the_first_avenger.png"
+    },
+    {
+      "title": "The Avengers",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2012-05-04",
+      "poster": "The_Avengers.jpeg"
+    },
+    {
+      "title": "Iron Man 3",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2013-05-03",
+      "poster": "Iron_Man_3.jpeg"
+    },
+    {
+      "title": "Thor: The Dark World",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2013-11-08",
+      "poster": "Thor_The_Dark_World.jpeg"
+    },
+    {
+      "title": "Daredevil",
+      "type": "Show",
+      "phase": "Phase Two",
+      "release_date": "2015-04-10",
+      "poster": "daredevil.webp"
+    },
+    {
+      "title": "Captain America: The Winter Soldier",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2014-04-04",
+      "poster": "captain_america_the_winter_soldier.png"
+    },
+    {
+      "title": "Guardians of the Galaxy",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2014-08-01",
+      "poster": "guardians_of_the_galaxy.png"
+    },
+    {
+      "title": "Avengers: Age of Ultron",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2015-05-01",
+      "poster": "Avengers_Age_of_Ultron.jpeg"
+    },
+    {
+      "title": "Ant-Man",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2015-07-17",
+      "poster": "Ant_Man.jpeg"
+    },
+    {
+      "title": "Captain America: Civil War",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2016-05-06",
+      "poster": "Captain_America_Civil_War.jpeg"
+    },
+    {
+      "title": "Doctor Strange",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2016-11-04",
+      "poster": "Doctor_Strange.jpeg"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-05-05",
+      "poster": "Guardians_of_the_Galaxy_Vol_2.jpeg"
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-07-07",
+      "poster": "Spider_Man_Homecoming.jpeg"
+    },
+    {
+      "title": "Thor: Ragnarok",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-11-03",
+      "poster": "Thor_Ragnarok.jpeg"
+    },
+    {
+      "title": "Black Panther",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-02-16",
+      "poster": "black_panther.png"
+    },
+    {
+      "title": "Avengers: Infinity War",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-04-27",
+      "poster": "Avengers_Infinity_War.jpeg"
+    },
+    {
+      "title": "Ant-Man and the Wasp",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-07-06",
+      "poster": "Ant_Man_and_the_Wasp.jpeg"
+    },
+    {
+      "title": "Captain Marvel",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-03-08",
+      "poster": "Captain_Marvel.png"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-04-26",
+      "poster": "Avengers_Endgame.png"
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-07-02",
+      "poster": "spider_man_far_from_home.png"
+    },
+    {
+      "title": "WandaVision (Not important)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-01-15",
+      "poster": "wandavision_not_important.jpg"
+    },
+    {
+      "title": "The Falcon and the Winter Soldier",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-03-19",
+      "poster": "The_Falcon_and_the_Winter_Soldier.jpg"
+    },
+    {
+      "title": "Loki (Season 1)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-06-09",
+      "poster": "Loki_season_1.jpg"
+    },
+    {
+      "title": "Black Widow",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-07-09",
+      "poster": "Black_Widow.jpeg"
+    },
+    {
+      "title": "What If...? (Season 1) (not important)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-08-11",
+      "poster": "what_if_season_1_not_important.jpg"
+    },
+    {
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-09-03",
+      "poster": "Shang_Chi_and_the_Legend_of_the_Ten_Rings.jpg"
+    },
+    {
+      "title": "Eternals",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-11-05",
+      "poster": "Eternals.jpg"
+    },
+    {
+      "title": "Hawkeye",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-11-24",
+      "poster": "Hawkeye.jpg"
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-12-17",
+      "poster": "Spider_Man_No_Way_Home.jpg"
+    },
+    {
+      "title": "Moon Knight",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-03-30",
+      "poster": "Moon_Knight.png"
+    },
+    {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-05-06",
+      "poster": "doctor_strange_in_the_multiverse_of_madness.png"
+    },
+    {
+      "title": "Ms. Marvel",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-06-08",
+      "poster": "ms_marvel.png"
+    },
+    {
+      "title": "Thor: Love and Thunder",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-07-08",
+      "poster": "Thor_Love_and_Thunder.jpg"
+    },
+    {
+      "title": "She-Hulk: Attorney at Law (not important, watch a YouTube summary)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-08-18",
+      "poster": "she_hulk_attorney_at_law_not_important_watch_a_youtube_summary.png"
+    },
+    {
+      "title": "Werewolf by Night (Special)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-10-07",
+      "poster": "werewolf_by_night_special.png"
+    },
+    {
+      "title": "Black Panther: Wakanda Forever",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-11-11",
+      "poster": "Black_Panther_Wakanda_Forever.jpg"
+    },
+    {
+      "title": "Guardians of the Galaxy Holiday Special",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-11-25",
+      "poster": "Guardians_of_the_Galaxy_holiday_special.webp"
+    },
+    {
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-02-17",
+      "poster": "Ant_Man_and_the_Wasp_Quantumania.jpg"
+    },
+    {
+      "title": "Secret Invasion (watch a summary)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2023-06-21",
+      "poster": "secret_invasion_watch_a_summary.jpg"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-05-05",
+      "poster": "Guardians_of_the_Galaxy_Vol_3.jpg"
+    },
+    {
+      "title": "Loki (Season 2)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2023-10-06",
+      "poster": "loki_season_2.jpg"
+    },
+    {
+      "title": "The Marvels",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-11-10",
+      "poster": "The_Marvels.jpg"
+    },
+    {
+      "title": "Echo (Not important)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-01-09",
+      "poster": "echo_not_important.jpg"
+    },
+    {
+      "title": "Agatha All Along (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-09-18",
+      "poster": "agatha_all_along_skip.jpg"
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2024-07-26",
+      "poster": "Deadpool_Wolverine.jpg"
+    },
+    {
+      "title": "What If...? (Season 3) (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-12-22",
+      "poster": "what_if_season_3_skip.jpg"
+    },
+    {
+      "title": "Captain America: Brave New World",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2025-02-14",
+      "poster": "Captain_America_Brave_New_World.jpg"
+    },
+    {
+      "title": "Daredevil: Born Again",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2025-03-04",
+      "poster": "daredevil_born_again.jpg"
+    },
+    {
+      "title": "Thunderbolts*",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2025-05-02",
+      "poster": "thunderbolts.webp"
+    },
+    {
+      "title": "Ironheart (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2025-06-24",
+      "poster": "ironheart_skip.jpg"
+    },
+    {
+      "title": "The Fantastic Four: First Steps",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2025-07-25",
+      "poster": "the_fantastic_four_first_steps.webp"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2026-07-31",
+      "poster": "Spider_Man_Brand_New_Day.jpg"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2026-12-18",
+      "poster": "Avengers_Doomsday.jpg"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2027-12-17",
+      "poster": "avengers_secret_wars.webp"
+    }
+  ],
+  "xmen": [
+    {
+      "title": "X-Men",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2000-07-14",
+      "poster": "x_men.jpg"
+    },
+    {
+      "title": "X2: X-Men United",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2003-05-02",
+      "poster": "x2_x_men_united.webp"
+    },
+    {
+      "title": "X-Men: The Last Stand",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2006-05-26",
+      "poster": "x_men_the_last_stand.webp"
+    },
+    {
+      "title": "X-Men Origins: Wolverine",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2009-05-01",
+      "poster": "x_men_origins_wolverine.jpg"
+    },
+    {
+      "title": "X-Men: First Class",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2011-06-03",
+      "poster": "x_men_first_class.jpg"
+    },
+    {
+      "title": "The Wolverine",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2013-07-26",
+      "poster": "the_wolverine.jpg"
+    },
+    {
+      "title": "X-Men: Days of Future Past",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2014-05-23",
+      "poster": "x_men_days_of_future_past.jpg"
+    },
+    {
+      "title": "X-Men: Apocalypse",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2016-05-27",
+      "poster": "x_men_apocalypse.jpg"
+    },
+    {
+      "title": "Logan",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2017-03-03",
+      "poster": "logan.jpg"
+    },
+    {
+      "title": "Deadpool",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2016-02-12",
+      "poster": "deadpool.jpg"
+    },
+    {
+      "title": "Deadpool 2",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2018-05-18",
+      "poster": "deadpool_2.jpg"
+    },
+    {
+      "title": "Dark Phoenix",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2019-06-07",
+      "poster": "dark_phoenix.jpg"
+    },
+    {
+      "title": "The New Mutants",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2020-08-28",
+      "poster": "the_new_mutants.jpg"
+    }
+  ]
+}

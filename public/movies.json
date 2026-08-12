@@ -1,0 +1,432 @@
+{
+  "mcu": [
+    {
+      "title": "Iron Man",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2008-05-02"
+    },
+    {
+      "title": "The Incredible Hulk",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2008-06-13"
+    },
+    {
+      "title": "Iron Man 2",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2010-05-07"
+    },
+    {
+      "title": "Thor",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2011-05-06"
+    },
+    {
+      "title": "Captain America: The First Avenger",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2011-07-22"
+    },
+    {
+      "title": "The Avengers",
+      "type": "Movie",
+      "phase": "Phase One",
+      "release_date": "2012-05-04"
+    },
+    {
+      "title": "Iron Man 3",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2013-05-03"
+    },
+    {
+      "title": "Thor: The Dark World",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2013-11-08"
+    },
+    {
+      "title": "Daredevil",
+      "type": "Show",
+      "phase": "Phase Two",
+      "release_date": "2015-04-10"
+    },
+    {
+      "title": "Captain America: The Winter Soldier",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2014-04-04"
+    },
+    {
+      "title": "Guardians of the Galaxy",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2014-08-01"
+    },
+    {
+      "title": "Avengers: Age of Ultron",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2015-05-01"
+    },
+    {
+      "title": "Ant-Man",
+      "type": "Movie",
+      "phase": "Phase Two",
+      "release_date": "2015-07-17"
+    },
+    {
+      "title": "Captain America: Civil War",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2016-05-06"
+    },
+    {
+      "title": "Doctor Strange",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2016-11-04"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-05-05"
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-07-07"
+    },
+    {
+      "title": "Thor: Ragnarok",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2017-11-03"
+    },
+    {
+      "title": "Black Panther",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-02-16"
+    },
+    {
+      "title": "Avengers: Infinity War",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-04-27"
+    },
+    {
+      "title": "Ant-Man and the Wasp",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2018-07-06"
+    },
+    {
+      "title": "Captain Marvel",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-03-08"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-04-26"
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "type": "Movie",
+      "phase": "Phase Three",
+      "release_date": "2019-07-02"
+    },
+    {
+      "title": "WandaVision (Not important)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-01-15"
+    },
+    {
+      "title": "The Falcon and the Winter Soldier",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-03-19"
+    },
+    {
+      "title": "Loki (Season 1)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-06-09"
+    },
+    {
+      "title": "Black Widow",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-07-09"
+    },
+    {
+      "title": "What If...? (Season 1) (not important)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-08-11"
+    },
+    {
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-09-03"
+    },
+    {
+      "title": "Eternals",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-11-05"
+    },
+    {
+      "title": "Hawkeye",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2021-11-24"
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2021-12-17"
+    },
+    {
+      "title": "Moon Knight",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-03-30"
+    },
+    {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-05-06"
+    },
+    {
+      "title": "Ms. Marvel",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-06-08"
+    },
+    {
+      "title": "Thor: Love and Thunder",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-07-08"
+    },
+    {
+      "title": "She-Hulk: Attorney at Law (not important, watch a YouTube summary)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-08-18"
+    },
+    {
+      "title": "Werewolf by Night (Special)",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-10-07"
+    },
+    {
+      "title": "Black Panther: Wakanda Forever",
+      "type": "Movie",
+      "phase": "Phase Four",
+      "release_date": "2022-11-11"
+    },
+    {
+      "title": "Guardians of the Galaxy Holiday Special",
+      "type": "Show",
+      "phase": "Phase Four",
+      "release_date": "2022-11-25"
+    },
+    {
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-02-17"
+    },
+    {
+      "title": "Secret Invasion (watch a summary)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2023-06-21"
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-05-05"
+    },
+    {
+      "title": "Loki (Season 2)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2023-10-06"
+    },
+    {
+      "title": "The Marvels",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2023-11-10"
+    },
+    {
+      "title": "Echo (Not important)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-01-09"
+    },
+    {
+      "title": "Agatha All Along (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-09-18"
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2024-07-26"
+    },
+    {
+      "title": "What If...? (Season 3) (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2024-12-22"
+    },
+    {
+      "title": "Captain America: Brave New World",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2025-02-14"
+    },
+    {
+      "title": "Daredevil: Born Again",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2025-03-04"
+    },
+    {
+      "title": "Thunderbolts*",
+      "type": "Movie",
+      "phase": "Phase Five",
+      "release_date": "2025-05-02"
+    },
+    {
+      "title": "Ironheart (skip)",
+      "type": "Show",
+      "phase": "Phase Five",
+      "release_date": "2025-06-24"
+    },
+    {
+      "title": "The Fantastic Four: First Steps",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2025-07-25"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2026-07-31"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2026-12-18"
+    },
+    {
+      "title": "Avengers: Secret Wars",
+      "type": "Movie",
+      "phase": "Phase Six",
+      "release_date": "2027-12-17"
+    }
+  ],
+  "xmen": [
+    {
+      "title": "X-Men",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2000-07-14"
+    },
+    {
+      "title": "X2: X-Men United",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2003-05-02"
+    },
+    {
+      "title": "X-Men: The Last Stand",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2006-05-26"
+    },
+    {
+      "title": "X-Men Origins: Wolverine",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2009-05-01"
+    },
+    {
+      "title": "X-Men: First Class",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2011-06-03"
+    },
+    {
+      "title": "The Wolverine",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2013-07-26"
+    },
+    {
+      "title": "X-Men: Days of Future Past",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2014-05-23"
+    },
+    {
+      "title": "X-Men: Apocalypse",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2016-05-27"
+    },
+    {
+      "title": "Logan",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2017-03-03"
+    },
+    {
+      "title": "Deadpool",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2016-02-12"
+    },
+    {
+      "title": "Deadpool 2",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2018-05-18"
+    },
+    {
+      "title": "Dark Phoenix",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2019-06-07"
+    },
+    {
+      "title": "The New Mutants",
+      "type": "Movie",
+      "phase": "X-Men Legacy (Fox)",
+      "release_date": "2020-08-28"
+    }
+  ]
+}
